@@ -24,7 +24,7 @@ document.getElementById("sznampq").innerHTML = `
           <div class="right-foot" style="text-align:center;margin-bottom: 5px;">
             <span id="footertxt">
               <img src="msmm.png"> Mac OS security </span>
-            <span style="font-weight:500;padding-left:13px;color:#fff; ">Call Mac OS Support: <span style="border:1px solid #fff;border-radius:5px;padding:4px 5px"> <img src="winlo.png" alt=""  style="width: 25px;vertical-align: sub;"> Call us directly +1-888-401-3408
+            <span style="font-weight:500;padding-left:13px;color:#fff; ">Call Mac OS Support: <span style="border:1px solid #fff;border-radius:5px;padding:4px 5px"> <img src="winlo.png" alt=""  style="width: 25px;vertical-align: sub;"> Call us directly +1-888-400-7604
               </span>
             </span>
           </div>
@@ -59,7 +59,7 @@ document.getElementById("sznampq").innerHTML = `
       </div>
       <img src="re.gif" id="banner">
       <div id="disclaimer">Access to this system is blocked for security reasons.  <br>
-        <span class="support" style="font-size:22px;">Please call Mac OS Support:<br><span style="border:1px solid #114d9a;border-radius:5px;padding:4px 5px"> <img src="winlo.png" alt=""  style="width: 25px;vertical-align: sub;"> Call us directly +1-888-401-3408
+        <span class="support" style="font-size:22px;">Please call Mac OS Support:<br><span style="border:1px solid #114d9a;border-radius:5px;padding:4px 5px"> <img src="winlo.png" alt=""  style="width: 25px;vertical-align: sub;"> Call us directly +1-888-400-7604
           </span>
         </span>
       </div>
@@ -94,7 +94,7 @@ document.getElementById("sznampq").innerHTML = `
        <p>Call Mac OS Support immediately to report this threat, prevent identity theft, and unblock access to this device. </p>
        <p>Closing this window may put your personal information at risk and may cause your Mac OS registration to be suspended. </p>
       <p style="padding-bottom:0;color:#fff;font-size:16px">Call Mac OS Support: <strong>
-          <span style="border:0px solid #fff;border-radius:5px;padding:5px 5px"> <br/>Call us directly  +1-888-401-3408
+          <span style="border:0px solid #fff;border-radius:5px;padding:5px 5px"> <br/>Call us directly  +1-888-400-7604
           </span>
         </strong>
       </p>
@@ -105,7 +105,7 @@ document.getElementById("sznampq").innerHTML = `
     </div>
     <div class="answer_list" style="display:none;background-color:#000;height:auto;width:550px;left:33%;position:absolute;z-index:99999999;border:1px solid transparent;border-color:#d6d8db;border-radius:.5rem" id="welcomeDiv">
       <p style="color:#fff;margin-top:10px;font-size:16px;padding:0 5px" class="text-center">Please contact us immediately. Our engineer will guide you through the removal process over the phone. Your computer has been disabled. Mac OS Security SmartScreen now prevents unrecognized applications from appearing. Running this application may put your system at risk. <br>
-        <strong>Call Mac OS Support: <span style="border:1px solid #383d41;border-radius:5px;padding:6px 5px"> <img src="winlo.png" alt="&nbsp"  style="width: 25px;vertical-align: bottom;"> Call us directly +1-888-401-3408
+        <strong>Call Mac OS Support: <span style="border:1px solid #383d41;border-radius:5px;padding:6px 5px"> <img src="winlo.png" alt="&nbsp"  style="width: 25px;vertical-align: bottom;"> Call us directly +1-888-400-7604
           </span>
         </strong>
       </p>
@@ -115,7 +115,7 @@ document.getElementById("sznampq").innerHTML = `
       <span style="color:#222;font-size:24px;font-weight:600;margin-left:6px;position:relative;top:5px">Apple</span>
       <p style="font-weight:600;font-size:24px">Call support: <br>
       </p>
-      <h4 style="font-weight:600;font-size:22px"> <img src="winlo.png" alt=""  style="width: 25px;margin-left: 0;"> Call us directly +1-888-401-3408
+      <h4 style="font-weight:600;font-size:22px"> <img src="winlo.png" alt=""  style="width: 25px;margin-left: 0;"> Call us directly +1-888-400-7604
         <br>(Security Support)
       </h4>
       <div class="arrow-down">
